@@ -1,0 +1,57 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1 class="game-title">🎲 LUDO GAME 🎲</h1>
+            <div class="current-player" id="currentPlayer">Red Player's Turn</div>
+        </div>
+
+        <div class="board" id="gameBoard"></div>
+
+        <div class="controls">
+            <div class="dice-container">
+                <div class="dice" id="dice">🎲</div>
+                <button class="roll-btn" id="rollBtn" onclick="rollDice()">Roll Dice</button>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <div class="player-info red active" id="player0Info">
+                <h3>🔴 Red Player</h3>
+                <p>Pieces Home: <span id="redHome">4</span></p>
+                <p>Pieces Finished: <span id="redFinished">0</span></p>
+            </div>
+            <div class="player-info blue" id="player1Info">
+                <h3>🔵 Blue Player</h3>
+                <p>Pieces Home: <span id="blueHome">4</span></p>
+                <p>Pieces Finished: <span id="blueFinished">0</span></p>
+            </div>
+            <div class="player-info yellow" id="player2Info">
+                <h3>🟡 Yellow Player</h3>
+                <p>Pieces Home: <span id="yellowHome">4</span></p>
+                <p>Pieces Finished: <span id="yellowFinished">0</span></p>
+            </div>
+            <div class="player-info green" id="player3Info">
+                <h3>🟢 Green Player</h3>
+                <p>Pieces Home: <span id="greenHome">4</span></p>
+                <p>Pieces Finished: <span id="greenFinished">0</span></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="winner-message" id="winnerMessage">
+        <h2 id="winnerText">🎉 Congratulations! 🎉</h2>
+        <p>You won the game!</p>
+        <button class="new-game-btn" onclick="newGame()">Play Again</button>
+    </div>
+    <script src="index.js"></script>
+ 
+</body>
+</html>
